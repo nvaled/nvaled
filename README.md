@@ -1,10 +1,8 @@
 <div align="center">
-  <img src="banner.svg" alt="nvaled — piccoli tool, fatti bene" width="100%">
+  <img src="banner.jpg" alt="nvaled" width="100%">
 </div>
 
 ## Ciao, sono nvaled
-
-Mi piace costruire tool piccoli che fanno una cosa sola e la fanno bene. Niente account, niente cloud, niente telemetria: se un programma può stare in locale, per me deve starci.
 
 Scrivo soprattutto **Python** e **TypeScript**, con un po' di **HTML/CSS** quando il progetto è una pagina e non un'app.
 
@@ -12,15 +10,15 @@ Scrivo soprattutto **Python** e **TypeScript**, con un po' di **HTML/CSS** quand
 
 ### 🐈 [buildcat](https://github.com/nvaled/buildcat)
 
-Un gatto pixel che vive sul desktop e reagisce ai build del tuo agente AI: confetti quando i test passano, una lacrima quando falliscono. TypeScript e Tauri, tutto su `127.0.0.1`.
+Un gatto pixel che vive sul desktop e reagisce ai build del tuo agente AI.
 
 ### 📊 [arenaAIapi](https://github.com/nvaled/arenaAIapi)
 
-Client Python tipizzato per le 21 classifiche di arena.ai. Legge il payload RSC della pagina, quindi non serve un browser. Una dipendenza, zero Selenium.
+Client Python tipizzato per le 21 classifiche di arena.ai, senza browser.
 
 ### 📖 JJK-PEDIA
 
-Una piccola enciclopedia su Jujutsu Kaisen, fatta di HTML e CSS. Il primo repo, quello dove ho imparato che il layout non si sistema da solo. Per ora lo tengo privato.
+Piccolo progetto scolastico.
 
 ## Stack
 
@@ -34,10 +32,10 @@ Una piccola enciclopedia su Jujutsu Kaisen, fatta di HTML e CSS. Il primo repo, 
 
 ## Fuori dal codice
 
-Guardo anime, disegno pixel e colleziono piccoli tool da riga di comando che probabilmente potrei riscrivere in dieci righe di Python. Il mio progetto preferito cambia ogni volta che qualcosa si rompe.
+Guardo anime e disegno pixel.
 
 ---
 
 <div align="center">
-  <sub>Questo profilo è scritto a mano. Il gatto è pixel, ma è fatto a mano anche lui.</sub>
+  <sub>README scritto a mano.</sub>
 </div>
