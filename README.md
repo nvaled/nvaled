@@ -18,9 +18,9 @@ Un gatto pixel che vive sul desktop e reagisce ai build del tuo agente AI: confe
 
 Client Python tipizzato per le 21 classifiche di arena.ai. Legge il payload RSC della pagina, quindi non serve un browser. Una dipendenza, zero Selenium.
 
-### 📖 [JJK-PEDIA](https://github.com/nvaled/JJK-PEDIA)
+### 📖 JJK-PEDIA
 
-Una piccola enciclopedia su Jujutsu Kaisen, fatta di HTML e CSS. Il primo repo, quello dove ho imparato che il layout non si sistema da solo.
+Una piccola enciclopedia su Jujutsu Kaisen, fatta di HTML e CSS. Il primo repo, quello dove ho imparato che il layout non si sistema da solo. Per ora lo tengo privato.
 
 ## Stack
 
