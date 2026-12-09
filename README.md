@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.jpg" alt="nvaled" width="100%">
+  <img src="nvaled-banner.jpg" alt="nvaled" width="100%">
 </div>
 
 ## Ciao, sono nvaled
