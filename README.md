@@ -2,23 +2,22 @@
   <img src="nvaled-banner.jpg" alt="nvaled" width="100%">
 </div>
 
-## Ciao, sono nvaled
+## ciao, sono vale 
 
-Scrivo soprattutto **Python** e **TypeScript**, con un po' di **HTML/CSS** quando il progetto è una pagina e non un'app.
-
-## Cosa sto costruendo
+## cosa sto costruendo (con ai)
 
 ### 🐈 [buildcat](https://github.com/nvaled/buildcat)
 
-Un gatto pixel che vive sul desktop e reagisce ai build del tuo agente AI.
+un gatto che vive sul desktop e reagisce ai build del tuo agente AI
 
 ### 📊 [arenaAIapi](https://github.com/nvaled/arenaAIapi)
 
-Client Python tipizzato per le 21 classifiche di arena.ai, senza browser.
+client Python  per le 21 classifiche di arena.ai 
 
+## cosa sto costruendo (senza ai)
 ### 📖 JJK-PEDIA
 
-Piccolo progetto scolastico.
+piccolo progetto scolastico
 
 ## Stack
 
@@ -30,12 +29,9 @@ Piccolo progetto scolastico.
   <img alt="CSS" src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white">
 </p>
 
-## Fuori dal codice
-
-Guardo anime e disegno pixel.
 
 ---
 
 <div align="center">
-  <sub>README scritto a mano.</sub>
+  <sub>heyy</sub>
 </div>
